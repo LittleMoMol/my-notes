@@ -8,21 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "d3194619e69ff391",
+            "id": "78b26e2e720dcc42",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/18 计算机网络/专题/复习资源.md",
+                "file": "1 课本知识文档/14 数学物理方程/章节知识/第 1 章 波动方程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "复习资源"
+              "title": "第 1 章 波动方程"
             }
           },
           {
-            "id": "5133dccfe2ef227a",
+            "id": "1de9a9d820f06538",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1 课本知识文档/14 数学物理方程/专题/背诵文档.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "背诵文档"
+            }
+          },
+          {
+            "id": "d8f440135d82475b",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -36,35 +50,35 @@
             }
           },
           {
-            "id": "074945fddeee1c29",
+            "id": "58767e6e74649979",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/16 机器学习/AI 课程/第 1 部分习题.md",
+                "file": "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "第 1 部分习题"
+              "title": "第 9 章 内积空间和希尔伯特空间"
             }
           },
           {
-            "id": "90680c67cb3c009b",
+            "id": "a4e8d5bb814dfeb4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/16 机器学习/AI 课程/第 1 部分测试.md",
+                "file": "1 课本知识文档/12 泛函分析基础/专题/二级结论.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "第 1 部分测试"
+              "title": "二级结论"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -123,7 +137,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 212.09423446655273,
+    "collapsed": true
   },
   "right": {
     "id": "0ec3758fbffb8fbe",
@@ -217,45 +232,46 @@
       "callout-manager:Insert Callout": false
     }
   },
-  "active": "589e4b59043e5674",
+  "active": "d8f440135d82475b",
   "lastOpenFiles": [
-    "1 课本知识文档/18 计算机网络/专题/复习资源.md",
+    "attachment/Pasted image 20261207002703.png",
+    "attachment/Pasted image 20261207002658.png",
+    "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
+    "未命名 6.md",
     "1 课本知识文档/18 计算机网络/专题/计网教材背诵.md",
+    "未命名 5.md",
+    "attachment/Pasted image 20261206225521.png",
+    "attachment/Pasted image 20261206225520.png",
+    "1 课本知识文档/12 泛函分析基础/章节知识/第 8 章 有界线性算子和连续线性泛函.md",
+    "1 课本知识文档/12 泛函分析基础/专题/二级结论.md",
+    "未命名 2.md",
+    "1 课本知识文档/14 数学物理方程/专题/背诵文档.md",
+    "考试资料.md",
+    "未命名.md",
+    "1 课本知识文档/14 数学物理方程/章节知识/第 1 章 波动方程.md",
+    "1 课本知识文档/14 数学物理方程/专题",
+    "1 课本知识文档/12 泛函分析基础/专题/背诵文档.md",
+    "1 课本知识文档/14 数学物理方程/章节知识/第 2 章 热传导方程.md",
+    "杂/下学期学分、学习方式.md",
+    "1 课本知识文档/14 数学物理方程/章节知识/第 3 章 调和方程.md",
+    "未命名 4.md",
+    "attachment/Pasted image 20261202231048.png",
     "1 课本知识文档/18 计算机网络/专题/计算机网络简明教程.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/第 3 章 关系数据库标准语言 SQL.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/第 2 章 关系数据库.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/第 1 章 绪论.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 4 部分讲义.md",
+    "未命名 3.md",
+    "未命名 1.md",
+    "写作/2026 年写作/19 三角函数与双曲函数在复平面上的统一.md",
+    "1 课本知识文档/16 机器学习/AI 课程/机器学习期末最终背诵文档.md",
+    "attachment/Pasted image 20261201085608.png",
     "1 课本知识文档/16 机器学习/AI 课程/专题 1：神经网络大分类.md",
     "1 课本知识文档/16 机器学习/AI 课程/第 2 部分讲义.md",
     "1 课本知识文档/16 机器学习/AI 课程/第 1 部分讲义.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 1 部分测试.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 1 部分习题.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 3 部分测试.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 3 部分讲义.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 3 部分习题.md",
-    "attachment/06_unet_diffusion.png",
-    "attachment/05_ae_vae_gan.png",
-    "attachment/04_hopfield_gnn.png",
-    "attachment/03_attention_transformer.png",
-    "attachment/02_rnn_lstm_gru.png",
-    "attachment/01_mlp_cnn_resnet.png",
-    "1 课本知识文档/16 机器学习/AI 课程/神经网络大分类专题.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 2 部分习题.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 2 部分测试.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 1 部分测试 - 副本.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第  部分测试.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 1 部分习题 - 副本 (2).md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 1 部分习题 - 副本.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/24信计1班-202405755504-赵默涵-MySQL第一次实践作业.md",
-    "attachment/IMG_20261111_195219.jpg",
-    "attachment/IMG_20261111_195238.jpg",
-    "attachment/IMG_20261111_195232.jpg",
-    "attachment/IMG_20261111_195226.jpg",
+    "1 课本知识文档/16 机器学习/AI 课程/总测试.md",
+    "attachment/ebe25d9e-cb5b-45a7-b85f-51ea904aa3de.png",
+    "attachment/Pasted image 20261129173346.png",
+    "attachment/Pasted image 20261129001244.png",
+    "attachment/Pasted image 20261129001036.png",
+    "attachment/Pasted image 20261129000207.png",
     "1 课本知识文档/16 机器学习/AI 课程",
-    "1 课本知识文档/18 计算机网络/章节知识/第 4 章 网络层.md",
-    "1 课本知识文档/18 计算机网络/章节知识/第 3 章 数据链路层.md",
-    "考试资料.md",
     "1 课本知识文档/18 计算机网络/专题",
     "1 课本知识文档/17 数据库原理与技术/专题",
     "1 课本知识文档/15 信息论/专题",
@@ -263,7 +279,6 @@
     "1 课本知识文档/17 数据库原理与技术/MySQL 操作笔记",
     "2 科研学习/知识杂谈",
     "1 课本知识文档/17 数据库原理与技术/章节知识/3.7.3 1、Python中数据库数据操作例子/__pycache__/crub.cpython-310.pyc",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/3.7.3 1、Python中数据库数据操作例子/__pycache__",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/3.7.3 1、Python中数据库数据操作例子/main.py"
+    "1 课本知识文档/17 数据库原理与技术/章节知识/3.7.3 1、Python中数据库数据操作例子/__pycache__"
   ]
 }
