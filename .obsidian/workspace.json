@@ -22,34 +22,6 @@
             }
           },
           {
-            "id": "1de9a9d820f06538",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1 课本知识文档/14 数学物理方程/专题/背诵文档.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "背诵文档"
-            }
-          },
-          {
-            "id": "d8f440135d82475b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1 课本知识文档/18 计算机网络/专题/计网教材背诵.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "计网教材背诵"
-            }
-          },
-          {
             "id": "58767e6e74649979",
             "type": "leaf",
             "state": {
@@ -76,9 +48,23 @@
               "icon": "lucide-file",
               "title": "二级结论"
             }
+          },
+          {
+            "id": "d8f440135d82475b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1 课本知识文档/18 计算机网络/专题/计网教材背诵.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "计网教材背诵"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -234,19 +220,30 @@
   },
   "active": "d8f440135d82475b",
   "lastOpenFiles": [
-    "attachment/Pasted image 20261207002703.png",
-    "attachment/Pasted image 20261207002658.png",
-    "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
-    "未命名 6.md",
-    "1 课本知识文档/18 计算机网络/专题/计网教材背诵.md",
-    "未命名 5.md",
-    "attachment/Pasted image 20261206225521.png",
-    "attachment/Pasted image 20261206225520.png",
-    "1 课本知识文档/12 泛函分析基础/章节知识/第 8 章 有界线性算子和连续线性泛函.md",
+    "attachment/Pasted image 20261208222827.png",
+    "attachment/Pasted image 20261208222758.png",
+    "attachment/Pasted image 20261208222635.png",
+    "attachment/Pasted image 20261208222527.png",
+    "attachment/Pasted image 20261208222132.png",
+    "attachment/Pasted image 20261208221638.png",
+    "attachment/Pasted image 20261208205908.png",
+    "attachment/Pasted image 20261208203242.png",
+    "attachment/Pasted image 20261208202929.png",
+    "attachment/Pasted image 20261208202556.png",
     "1 课本知识文档/12 泛函分析基础/专题/二级结论.md",
-    "未命名 2.md",
-    "1 课本知识文档/14 数学物理方程/专题/背诵文档.md",
+    "1 课本知识文档/18 计算机网络/专题/计网教材背诵.md",
+    "attachment/Pasted image 20261208201345.png",
+    "未命名 10.md",
+    "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
+    "未命名 9.md",
+    "未命名 8.md",
+    "未命名 7.md",
+    "未命名 6.md",
     "考试资料.md",
+    "1 课本知识文档/14 数学物理方程/专题/背诵文档.md",
+    "未命名 5.md",
+    "1 课本知识文档/12 泛函分析基础/章节知识/第 8 章 有界线性算子和连续线性泛函.md",
+    "未命名 2.md",
     "未命名.md",
     "1 课本知识文档/14 数学物理方程/章节知识/第 1 章 波动方程.md",
     "1 课本知识文档/14 数学物理方程/专题",
@@ -255,22 +252,11 @@
     "杂/下学期学分、学习方式.md",
     "1 课本知识文档/14 数学物理方程/章节知识/第 3 章 调和方程.md",
     "未命名 4.md",
-    "attachment/Pasted image 20261202231048.png",
     "1 课本知识文档/18 计算机网络/专题/计算机网络简明教程.md",
     "未命名 3.md",
     "未命名 1.md",
     "写作/2026 年写作/19 三角函数与双曲函数在复平面上的统一.md",
     "1 课本知识文档/16 机器学习/AI 课程/机器学习期末最终背诵文档.md",
-    "attachment/Pasted image 20261201085608.png",
-    "1 课本知识文档/16 机器学习/AI 课程/专题 1：神经网络大分类.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 2 部分讲义.md",
-    "1 课本知识文档/16 机器学习/AI 课程/第 1 部分讲义.md",
-    "1 课本知识文档/16 机器学习/AI 课程/总测试.md",
-    "attachment/ebe25d9e-cb5b-45a7-b85f-51ea904aa3de.png",
-    "attachment/Pasted image 20261129173346.png",
-    "attachment/Pasted image 20261129001244.png",
-    "attachment/Pasted image 20261129001036.png",
-    "attachment/Pasted image 20261129000207.png",
     "1 课本知识文档/16 机器学习/AI 课程",
     "1 课本知识文档/18 计算机网络/专题",
     "1 课本知识文档/17 数据库原理与技术/专题",
