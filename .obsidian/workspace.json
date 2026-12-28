@@ -8,63 +8,74 @@
         "type": "tabs",
         "children": [
           {
-            "id": "78b26e2e720dcc42",
+            "id": "f863f047634b4dca",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/14 数学物理方程/章节知识/第 1 章 波动方程.md",
+                "file": "写作/2026 年写作/21 计算图入门——从一笔订单，到一张真正运行起来的图.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "第 1 章 波动方程"
+              "title": "21 计算图入门——从一笔订单，到一张真正运行起来的图"
             }
           },
           {
-            "id": "58767e6e74649979",
+            "id": "5fbf9a6bc29e9633",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
+                "file": "1 课本知识文档/13 复变函数/章节知识/第 4 章 解析函数的幂级数表示法.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "第 9 章 内积空间和希尔伯特空间"
+              "title": "第 4 章 解析函数的幂级数表示法"
             }
           },
           {
-            "id": "7a644dd7829307e4",
+            "id": "892af81e61fead47",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/17 数据库原理与技术/章节知识/数据库极简讲义.md",
+                "file": "1 课本知识文档/13 复变函数/章节知识/第 5 章 解析函数的洛朗 (Laurent) 展式与孤立奇点.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "数据库极简讲义"
+              "title": "第 5 章 解析函数的洛朗 (Laurent) 展式与孤立奇点"
             }
           },
           {
-            "id": "30d961c6990d65b1",
+            "id": "e71c579c3c4b7275",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1 课本知识文档/17 数据库原理与技术/MySQL 操作笔记/第 1 篇 基础篇.md",
+                "file": "1 课本知识文档/13 复变函数/章节知识/第 6 章 留数定理及其应用.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "第 1 篇 基础篇"
+              "title": "第 6 章 留数定理及其应用"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -123,7 +134,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 212.09423446655273,
+    "width": 200,
     "collapsed": true
   },
   "right": {
@@ -218,52 +229,53 @@
       "callout-manager:Insert Callout": false
     }
   },
-  "active": "7a644dd7829307e4",
+  "active": "f863f047634b4dca",
   "lastOpenFiles": [
-    "1 课本知识文档/17 数据库原理与技术/MySQL 操作笔记/第 1 篇 基础篇.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/数据库极简讲义.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/第 3 章 关系数据库标准语言 SQL.md",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/第 2 章 关系数据库.md",
-    "attachment/Pasted image 20261212131633.png",
-    "attachment/Pasted image 20261212125403.png",
-    "attachment/Pasted image 20261212125256.png",
-    "attachment/Pasted image 20261212125244.png",
-    "attachment/Pasted image 20261212125229.png",
-    "attachment/Pasted image 20261212124037.png",
-    "attachment/Pasted image 20261212123645.png",
-    "attachment/Pasted image 20261211203249.png",
-    "attachment/Pasted image 20261211201124.png",
-    "未命名 12.md",
-    "attachment/Pasted image 20261211152302.png",
-    "未命名 11.md",
-    "未命名.md",
-    "1 课本知识文档/17 数据库原理与技术/MySQL 操作笔记/第 2 篇 进阶篇.md",
-    "1 课本知识文档/12 泛函分析基础/专题/二级结论.md",
-    "1 课本知识文档/18 计算机网络/专题/计网教材知识.md",
-    "1 课本知识文档/18 计算机网络/专题/背诵文档 题目部分.md",
-    "1 课本知识文档/18 计算机网络/专题/计网考前一天速记背诵.md",
-    "未命名 10.md",
-    "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
-    "未命名 9.md",
-    "未命名 8.md",
-    "未命名 7.md",
-    "未命名 6.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 4 章 解析函数的幂级数表示法.md",
+    "写作/2026 年写作/15 Python 向量化编程入门.md",
+    "写作/2026 年写作/21 计算图入门——从一笔订单，到一张真正运行起来的图.md",
+    "写作/2026 年写作/2026 年回忆录.md",
+    "写作/2026 年写作/20 最近碎碎念——别总惦记上岸了，去海底世界冒险吧.md",
     "考试资料.md",
-    "1 课本知识文档/14 数学物理方程/专题/背诵文档.md",
-    "未命名 5.md",
-    "1 课本知识文档/12 泛函分析基础/章节知识/第 8 章 有界线性算子和连续线性泛函.md",
-    "未命名 2.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 3 章 复变函数的积分.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 6 章 留数定理及其应用.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 7 章 共形映射.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 5 章 解析函数的洛朗 (Laurent) 展式与孤立奇点.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 2 章 解析函数.md",
+    "1 课本知识文档/13 复变函数/章节知识/第 1 章 复数与复变函数.md",
+    "1 课本知识文档/12 泛函分析基础/章节知识/第 9 章 内积空间和希尔伯特空间.md",
+    "1 课本知识文档/12 泛函分析基础/专题/知识点背诵文档草稿.md",
+    "1 课本知识文档/12 泛函分析基础/专题/小题结论速记.md",
+    "1 课本知识文档/12 泛函分析基础/专题/泛函分析补充习题.md",
+    "1 课本知识文档/12 泛函分析基础/章节知识/第 10 章 巴拿赫空间中的基本定理.md",
     "1 课本知识文档/14 数学物理方程/章节知识/第 1 章 波动方程.md",
+    "1 课本知识文档/14 数学物理方程/章节知识/第 2 章 热传导方程.md",
+    "1 课本知识文档/14 数学物理方程/章节知识/第 3 章 调和方程.md",
+    "1 课本知识文档/14 数学物理方程/分考点习题与答案/第三章 考点 4 格林函数的定义与五个性质的证明.md",
+    "1 课本知识文档/14 数学物理方程/专题/数理方程速记文档第 1 版.md",
+    "1 课本知识文档/14 数学物理方程/专题/卷子——证明题答案.md",
+    "1 课本知识文档/14 数学物理方程/专题/卷子——数理方程成果检测试卷.md",
+    "1 课本知识文档/14 数学物理方程/专题/卷子——分析题答案.md",
+    "1 课本知识文档/14 数学物理方程/专题/卷子——计算题答案.md",
+    "attachment/Pasted image 20261220235438.png",
+    "attachment/Pasted image 20261219184257.png",
+    "attachment/Pasted image 20261219183025.png",
+    "attachment/Pasted image 20261219183014.png",
+    "attachment/Pasted image 20261219183004.png",
+    "attachment/Pasted image 20261219182949.png",
+    "attachment/Pasted image 20261219182933.png",
+    "attachment/Pasted image 20261219182916.png",
+    "attachment/Pasted image 20261219182853.png",
+    "attachment/Pasted image 20261219182623.png",
+    "1 课本知识文档/14 数学物理方程/分考点习题与答案",
+    "1 课本知识文档/14 数学物理方程/新建文件夹",
     "1 课本知识文档/14 数学物理方程/专题",
-    "1 课本知识文档/12 泛函分析基础/专题/背诵文档.md",
     "1 课本知识文档/16 机器学习/AI 课程",
     "1 课本知识文档/18 计算机网络/专题",
     "1 课本知识文档/17 数据库原理与技术/专题",
     "1 课本知识文档/15 信息论/专题",
     "1 课本知识文档/12 泛函分析基础/专题",
     "1 课本知识文档/17 数据库原理与技术/MySQL 操作笔记",
-    "2 科研学习/知识杂谈",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/3.7.3 1、Python中数据库数据操作例子/__pycache__/crub.cpython-310.pyc",
-    "1 课本知识文档/17 数据库原理与技术/章节知识/3.7.3 1、Python中数据库数据操作例子/__pycache__"
+    "2 科研学习/知识杂谈"
   ]
 }
